@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Lareau — Garrett Tallinger et la mise en culture concertée — Fiche + Flashcards</title>
+<meta name="description" content="Chapitre 3 : Le rythme effréné de la mise en culture concertée — Annette Lareau, Enfances inégales (Unequal Childhoods)" />
+<style>
+  :root{
+    --bg:#0b1020;
+    --surface:#0f172a;
+    --panel:#111b33;
+    --text:#e6eaf2;
+    --muted:#a3adc2;
+    --link:#7aa2ff;
+    --accent:#f472b6;
+    --accent-2:#a78bfa;
+    --warn:#fbbf24;
+    --ok:#34d399;
+    --danger:#fb7185;
+    --chip:#17233e;
+    --border:#1d2a44;
+    --shadow: 0 10px 28px rgba(0,0,0,.35);
+    --radius:16px; --r-sm:12px;
+  }
+  [data-theme="light"]{
+    --bg:#f7fafc;
+    --surface:#ffffff;
+    --panel:#ffffff;
+    --text:#0f172a;
+    --muted:#475569;
+    --link:#2563eb;
+    --accent:#db2777;
+    --accent-2:#7c3aed;
+    --warn:#f59e0b;
+    --ok:#22c55e;
+    --danger:#f43f5e;
+    --chip:#e2e8f0;
+    --border:#e5e7eb;
+    --shadow: 0 10px 28px rgba(15, 23, 42, .08);
+  }
+
+  *{box-sizing:border-box}
+  html,body{margin:0; background:var(--bg); color:var(--text);
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, "Helvetica Neue", Arial;}
+  a{color:var(--link); text-decoration:none}
+  .container{max-width:1180px; margin:28px auto 100px; padding:0 18px}
+
+  header.hero{
+    background:linear-gradient(140deg, rgba(244,114,182,.15), rgba(167,139,250,.1));
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:22px;
+    box-shadow:var(--shadow);
+  }
+
+  .callout.danger {
+    border-left-color: var(--danger);
+    background: linear-gradient(90deg, rgba(251, 113, 133, 0.14), transparent);
+  }
+
+  .hero h1{margin:0 0 6px; font-size: clamp(18px, 3.5vw, 28px)}
+  .hero .sub{margin:0; color:var(--muted); font-size:14px; line-height:1.5}
+  .toolbar{display:flex; gap:10px; flex-wrap:wrap; margin-top:14px}
+  .btn{
+    appearance:none; border:1px solid var(--border); background:var(--surface);
+    color:var(--text); padding:10px 14px; border-radius:12px; cursor:pointer;
+    font-weight:700; box-shadow:var(--shadow); transition:.18s transform;
+    user-select:none;
+  }
+  .btn:hover{transform: translateY(-1px)}
+  .btn:active{transform: translateY(0)}
+  .btn.primary{background:var(--link); color:#fff; border-color:transparent}
+  .btn.success{background:var(--ok); color:#00140a; border-color:transparent}
+  .btn.warn{background:var(--warn); color:#1b1200; border-color:transparent}
+  .btn.danger-btn{background:var(--danger); color:#fff; border-color:transparent}
+  .btn.ghost{background:transparent}
+
+  .grid{display:grid; grid-template-columns: 1fr; gap:22px; margin-top:22px}
+  @media (min-width: 1000px){ .grid{ grid-template-columns: 440px 1fr } }
+
+  .fc-panel{
+    background:var(--panel); border:1px solid var(--border); border-radius:var(--radius);
+    box-shadow:var(--shadow); padding:16px; position:sticky; top:14px; align-self:start;
+  }
+  .fc-header{display:flex; justify-content:space-between; gap:10px; align-items:center; margin-bottom:10px; flex-wrap:wrap;}
+  .fc-title{margin:0; font-size:20px}
+  .meta{color:var(--muted); font-size:13px; margin-bottom:8px;}
+  .progress{
+    height:10px; border-radius:999px; background:rgba(244,114,182,.18); overflow:hidden; border:1px solid var(--border)
+  }
+  .progress > i{display:block; height:100%; width:0%; background:linear-gradient(90deg, var(--accent), var(--accent-2)); transition:.25s width}
+  .score{display:flex; gap:8px; align-items:center; margin:10px 0 6px; flex-wrap:wrap;}
+  .score .pill{background:var(--chip); color:var(--muted); border:1px solid var(--border);
+    border-radius:999px; padding:6px 12px; font-weight:700; font-size:12px}
+  .score .pill.good{background:rgba(52,211,153,.2); color:var(--ok); border-color:var(--ok)}
+  .score .pill.bad{background:rgba(251,113,133,.2); color:var(--danger); border-color:var(--danger)}
+  .fc-controls{display:flex; gap:8px; flex-wrap:wrap; margin:8px 0 12px}
+  
+  .fc-cardwrap{margin-top:12px; min-height: 260px;}
+  
+  .flashcard{
+    position: relative; width: 100%; min-height: 260px; cursor: pointer;
+    border-radius: 16px; border: 2px solid var(--border);
+    background: linear-gradient(135deg, rgba(244,114,182,.08), rgba(167,139,250,.08));
+    box-shadow: var(--shadow); overflow: hidden;
+  }
+  
+  .fc-face{
+    position: absolute; top: 0; left: 0; width: 100%; height: 100%; padding: 24px;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    text-align: center; transition: opacity 0.3s ease, visibility 0.3s ease;
+  }
+  
+  .fc-front{background: linear-gradient(135deg, rgba(244,114,182,.1), rgba(167,139,250,.05)); opacity: 1; visibility: visible;}
+  .fc-back{background: linear-gradient(135deg, rgba(167,139,250,.1), rgba(244,114,182,.05)); opacity: 0; visibility: hidden;}
+  .flashcard.flipped .fc-front{opacity: 0; visibility: hidden;}
+  .flashcard.flipped .fc-back{opacity: 1; visibility: visible;}
+  
+  .fc-label{font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px;
+    color: var(--accent); margin-bottom: 12px; padding: 4px 12px; background: rgba(244,114,182,.15); border-radius: 20px;}
+  .fc-back .fc-label{color: var(--accent-2); background: rgba(167,139,250,.15);}
+  .fc-q{font-weight: 700; font-size: 17px; line-height: 1.5; color: var(--text); max-width: 100%;}
+  .fc-a{font-size: 15px; color: var(--text); line-height: 1.6; white-space: pre-line; max-width: 100%; overflow-y: auto; max-height: 180px;}
+  .fc-hint{color: var(--muted); font-size: 12px; margin-top: 16px; padding: 6px 12px; background: rgba(163,173,194,.1); border-radius: 8px;}
+  .fc-result-btns{display: flex; gap: 12px; margin-top: 16px; justify-content: center;}
+  .fc-result-btns .btn{flex: 1; padding: 14px 20px; font-size: 15px;}
+  
+  .btn.icon{display:inline-flex; align-items:center; justify-content:center; gap:6px; font-size:14px;}
+  .caps{font-variant: all-small-caps; letter-spacing:.4px}
+  .key{font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--chip);
+    border: 1px solid var(--border); border-radius: 6px; padding: 2px 8px; font-size: 11px; color: var(--muted);}
+
+  .card{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius);
+    padding:22px; box-shadow:var(--shadow); position:relative;}
+  .card h2{margin-top:0; font-size: clamp(18px, 3vw, 26px)}
+  .card h3{color:var(--accent); margin-top: 1.5rem}
+  .card h4{color:var(--accent-2); margin-top: 1.2rem; margin-bottom: 0.5rem}
+  .copybar{position:absolute; top:12px; right:12px; display:flex; gap:8px}
+  .callout{border-left:6px solid var(--accent); background:linear-gradient(90deg, rgba(244,114,182,.14), transparent);
+    padding:12px 14px; border-radius: var(--r-sm); margin:12px 0}
+  .callout.ex{border-left-color:var(--accent-2); background:linear-gradient(90deg, rgba(167,139,250,.14), transparent)}
+  .callout.points{border-left-color:#60a5fa; background:linear-gradient(90deg, rgba(96,165,250,.14), transparent)}
+  .callout.warn-box{border-left-color:var(--warn); background:linear-gradient(90deg, rgba(251,191,36,.14), transparent)}
+  mark{background:linear-gradient(180deg, rgba(250,204,21,.36), rgba(250,204,21,.18)); border-radius:4px; padding:0 .2em}
+  ul{margin-top:6px}
+  .toc{display:flex; gap:8px; flex-wrap:wrap; margin-top:8px}
+  .toc a{padding:8px 10px; border:1px solid var(--border); border-radius:12px; background:var(--surface); color:var(--link); font-weight:700; font-size:12px;}
+  .muted{color:var(--muted)}
+  blockquote{border-left:3px solid var(--accent-2); margin:12px 0; padding:8px 14px; background:rgba(167,139,250,.05); border-radius:0 8px 8px 0; font-style:italic;}
+  
+  table.data{width:100%; border-collapse:collapse; font-size:13px; margin:12px 0;}
+  table.data th, table.data td{padding:8px 6px; border:1px solid var(--border); text-align:left;}
+  table.data th{background:var(--chip); font-weight:700;}
+  table.data tr:nth-child(even){background:rgba(122,162,255,.03);}
+
+  @media print{
+    .fc-panel, .toolbar, .copybar, .toc{display:none !important}
+    .grid{grid-template-columns: 1fr}
+    body{background:#fff; color:#000}
+    .card{break-inside: avoid; border-color:#ddd; box-shadow:none}
+  }
+</style>
+</head>
+<body data-theme="dark">
+<div class="container">
+  <header class="hero">
+    <h1>⚽ LAREAU — Garrett Tallinger et la mise en culture concertée</h1>
+    <p class="sub">Chapitre 3 : Le rythme effréné de la mise en culture concertée<br>
+    Annette Lareau, <em>Enfances inégales. Classes sociales, familles, écoles</em> (Unequal Childhoods, 2003)</p>
+    <div class="toolbar">
+      <button class="btn" id="toggleTheme">🌗 Mode clair/sombre</button>
+      <button class="btn warn" id="btnPrint">🖨️ Imprimer / PDF</button>
+      <button class="btn ghost" id="btnScrollFC">🃏 Aller aux flashcards</button>
+    </div>
+  </header>
+
+  <div class="grid" id="grid">
+    <!-- ============ FLASHCARDS ============ -->
+    <aside class="fc-panel" id="flashcards">
+      <div class="fc-header">
+        <h2 class="fc-title">Flashcards <span class="caps" style="color:var(--muted)">Lareau</span></h2>
+      </div>
+      <p class="meta"><span class="key">Espace</span> retourner · <span class="key">←</span> <span class="key">→</span> naviguer · <span class="key">G</span> su · <span class="key">B</span> pas su</p>
+
+      <div class="score">
+        <span class="pill">Carte <b id="fcIndex">1</b> / <b id="fcTotal">-</b></span>
+        <span class="pill good">✅ <b id="fcGood">0</b></span>
+        <span class="pill bad">❌ <b id="fcBad">0</b></span>
+      </div>
+      <div class="progress"><i id="fcBar"></i></div>
+
+      <div class="fc-controls">
+        <button class="btn icon" id="btnPrev">⬅️ Préc.</button>
+        <button class="btn icon primary" id="btnFlip">🔄 Retourner</button>
+        <button class="btn icon" id="btnNext">Suiv. ➡️</button>
+      </div>
+      <div class="fc-controls">
+        <button class="btn icon" id="btnShuffle">🎲 Mélanger</button>
+        <button class="btn icon" id="btnReset">🔁 Reset</button>
+        <button class="btn icon" id="btnSpeak">🔊 Écouter</button>
+      </div>
+
+      <div class="fc-cardwrap">
+        <div class="flashcard" id="flashcard">
+          <div class="fc-face fc-front">
+            <div class="fc-label">❓ Question</div>
+            <div class="fc-q" id="fcQuestion">Chargement...</div>
+            <div class="fc-hint">Cliquez ou <span class="key">Espace</span></div>
+          </div>
+          <div class="fc-face fc-back">
+            <div class="fc-label">✅ Réponse</div>
+            <div class="fc-a" id="fcAnswer">Chargement...</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fc-result-btns">
+        <button class="btn icon success" id="btnKnew">✅ J'ai su</button>
+        <button class="btn icon danger-btn" id="btnDidntKnow">❌ Je n'ai pas su</button>
+      </div>
+    </aside>
+
+    <!-- ============ FICHE DE COURS ============ -->
+    <main>
+      <div class="card">
+        <h2>📚 Sommaire</h2>
+        <div class="toc">
+          <a href="#intro">Introduction</a>
+          <a href="#concept">Mise en culture concertée</a>
+          <a href="#famille">La famille Tallinger</a>
+          <a href="#organisation">Organisation quotidienne</a>
+          <a href="#travail">Le travail parental</a>
+          <a href="#enfants">Point de vue des enfants</a>
+          <a href="#fratrie">Relations fraternelles</a>
+          <a href="#argent">L'argent invisible</a>
+          <a href="#competences">Compétences acquises</a>
+          <a href="#couts">Avantages et coûts</a>
+          <a href="#vocabulary">Vocabulaire</a>
+          <a href="#synthese">Synthèse</a>
+        </div>
+      </div>
+
+      <!-- INTRODUCTION -->
+      <section class="card" id="intro">
+        <div class="copybar"><button class="btn ghost" data-copy="#intro">📋 Copier</button></div>
+        <h2>Introduction — La scène fondatrice</h2>
+        
+        <div class="callout">
+          <blockquote>
+            (Un mercredi du mois de mai, Don Tallinger rentre du travail. Il est environ 22 heures.) Don se dirige vers le téléphone et s'arrête devant le calendrier [...]. Lorsqu'il découvre que la soirée du lendemain est vide, [...] Don imite la façon dont les haltérophiles célèbrent une victoire en levant [silencieusement] les deux bras au-dessus de sa poitrine, poings serrés.
+          </blockquote>
+        </div>
+
+        <div class="callout danger">
+          <p><strong>Signification de cette scène :</strong></p>
+          <p>L'euphorie de M. Tallinger à l'idée d'une <mark>soirée sans engagement</mark> témoigne du <strong>rythme effréné</strong> de sa famille.</p>
+          <p>→ Souligne l'emprise de la mise en culture concertée des talents des enfants sur le <strong>temps libre des adultes</strong>.</p>
+        </div>
+
+        <div class="callout points">
+          <p><strong>Organisation familiale typique des classes moyennes :</strong></p>
+          <ul>
+            <li>Don et Louise Tallinger : emplois hautement qualifiés, <strong>travail à plein temps</strong>, voyages</li>
+            <li>Trois enfants inscrits à de <strong>nombreuses activités</strong></li>
+            <li>Chaque soir de semaine ou jour de week-end : activités, souvent à des <strong>heures et lieux différents</strong></li>
+            <li>Les activités sportives encadrées = <strong>priorité absolue</strong></li>
+          </ul>
+        </div>
+
+        <div class="callout ex">
+          <p><strong>Symbole : la carte de Noël</strong></p>
+          <p>Les trois garçons photographiés dans leur <strong>tenue de football</strong>, chacun le pied sur un ballon → illustre le <strong>rôle central</strong> accordé aux activités sportives organisées.</p>
+        </div>
+      </section>
+
+      <!-- CONCEPT -->
+      <section class="card" id="concept">
+        <div class="copybar"><button class="btn ghost" data-copy="#concept">📋 Copier</button></div>
+        <h2>Le concept de mise en culture concertée (concerted cultivation)</h2>
+        
+        <div class="callout">
+          <p><strong>Définition de la mise en culture concertée :</strong></p>
+          <p>Stratégies d'éducation des enfants qui <mark>favorisent le développement individuel de chaque enfant</mark>, parfois au <strong>détriment des temps familiaux</strong> et des besoins collectifs.</p>
+        </div>
+
+        <div class="callout points">
+          <p><strong>Caractéristiques principales :</strong></p>
+          <ul>
+            <li><strong>Participation à des activités</strong> en dehors de la maison (sport, musique, etc.)</li>
+            <li><strong>Organisation intensive</strong> du temps des enfants par les adultes</li>
+            <li>Transmission de <strong>compétences et dispositions</strong> pour naviguer dans les institutions</li>
+            <li>Développement d'un <strong>sentiment de légitimité</strong> chez les enfants</li>
+          </ul>
+        </div>
+
+        <div class="callout ex">
+          <p><strong>Ce que les enfants apprennent (au-delà du sport ou de la musique) :</strong></p>
+          <ul>
+            <li>À se percevoir comme <strong>spéciaux</strong></li>
+            <li>À <strong>attendre certains services</strong> de la part des adultes</li>
+            <li>Un ensemble de <strong>compétences précieuses</strong> dans les professions intermédiaires et supérieures :
+              <ul>
+                <li>Fixer des priorités</li>
+                <li>Gérer un itinéraire</li>
+                <li>Serrer la main à des inconnus</li>
+                <li>Travailler en équipe</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+
+        <div class="callout warn-box">
+          <p><strong>⚠️ Coûts identifiés :</strong></p>
+          <ul>
+            <li>Enfants des classes moyennes plus <strong>compétitifs et hostiles</strong> envers leurs frères et sœurs</li>
+            <li>Liens <strong>beaucoup plus faibles</strong> avec la famille élargie</li>
+            <li><strong>Moins d'interactions en face à face</strong> entre membres de la famille</li>
+            <li>Parents et enfants <strong>rarement réunis</strong> dans la même pièce (sauf repas, 1-2 fois/semaine)</li>
+          </ul>
+        </div>
+
+        <div class="callout danger">
+          <p><strong>Paradoxe central :</strong></p>
+          <p>Plus les enfants participent à un grand nombre d'activités, <mark>moins ils ont l'occasion d'interagir en face à face</mark> avec les membres de leur propre famille.</p>
+        </div>
+      </section>
+
+      <!-- LA FAMILLE TALLINGER -->
+      <section class="card" id="famille">
+        <div class="copybar"><button class="btn ghost" data-copy="#famille">📋 Copier</button></div>
+        <h2>La famille Tallinger — Portrait sociologique</h2>
+        
+        <h3>Profil socio-économique</h3>
+
+        <div class="callout">
+          <table class="data">
+            <tbody>
+              <tr><td><strong>Résidence</strong></td><td>Maison 4 chambres, 3 SDB, banlieue tranquille (Nord-Est USA), maisons à 250 000$</td></tr>
+              <tr><td><strong>Âge des parents</strong></td><td>40 ans tous les deux, mariés depuis 12 ans, « récidivistes » (2e mariage)</td></tr>
+              <tr><td><strong>Diplômes</strong></td><td>Tous deux licence (Ivy League), pratiquaient le sport à l'université</td></tr>
+              <tr><td><strong>Professions</strong></td><td>Consultants (Don : levée de fonds, Louise : ressources humaines), même entreprise</td></tr>
+              <tr><td><strong>Revenu</strong></td><td><strong>175 000 $/an</strong></td></tr>
+              <tr><td><strong>Horaires</strong></td><td>Flexibles mais travail le soir/week-end, voyages fréquents (Don : 3j/semaine, Louise : évite les nuits)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Les trois fils</h3>
+
+        <div class="callout ex">
+          <table class="data">
+            <thead>
+              <tr><th>Prénom</th><th>Âge</th><th>Niveau</th><th>Caractéristiques</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Garrett</strong></td><td>10 ans</td><td>CM1</td><td>« Enfant cible » de l'enquête. Grand, blond, sérieux, timide et réservé mais compétitif. Excellent en sport (football, baseball, natation) et à l'école (« parfaitement à sa place »).</td></tr>
+              <tr><td><strong>Spencer</strong></td><td>7 ans</td><td>CE1</td><td>Extraverti, bavard. Moins doué/intéressé par le sport que Garrett. Qualifié pour le programme « haut potentiel » (QI > 125).</td></tr>
+              <tr><td><strong>Sam</strong></td><td>4 ans</td><td>Maternelle</td><td>Robuste, blonds, rire aigu. Pas encore d'activités organisées importantes. Souvent « otage » de l'emploi du temps de ses frères.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Environnement racial et social</h3>
+
+        <div class="callout warn-box">
+          <p><strong>Univers social homogène :</strong></p>
+          <ul>
+            <li>Amis, baby-sitters, voisins, enseignants : <strong>quasi tous blancs</strong></li>
+            <li>École : ~<strong>90% blancs</strong> (3 Noirs, 1 Asiatique dans les deux classes de CM1)</li>
+            <li>Équipe de natation : <strong>entièrement blanche</strong></li>
+            <li>Country club : public et employés blancs (sauf 1 maître-nageur noir)</li>
+            <li>Baseball : équipes adverses parfois avec enfants noirs</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ORGANISATION QUOTIDIENNE -->
+      <section class="card" id="organisation">
+        <div class="copybar"><button class="btn ghost" data-copy="#organisation">📋 Copier</button></div>
+        <h2>L'organisation de la vie quotidienne — Développer Garrett</h2>
+        
+        <div class="callout danger">
+          <p><strong>Principe d'organisation :</strong></p>
+          <p>Les horaires des deux aînés (surtout <strong>Garrett</strong>) <mark>déterminent le rythme de vie de tous les membres de la famille</mark>.</p>
+        </div>
+
+        <h3>Activités de Garrett (mai)</h3>
+
+        <div class="callout">
+          <p><strong>Six activités simultanées :</strong></p>
+          <ol>
+            <li><strong>Baseball</strong></li>
+            <li><strong>Football à Forest</strong> (club privé)</li>
+            <li><strong>Football inter-comtés</strong> (équipe d'élite « All-Star »)</li>
+            <li><strong>Natation</strong> (équipe de natation)</li>
+            <li><strong>Piano</strong></li>
+            <li><strong>Saxophone</strong> (seule activité à l'école)</li>
+          </ol>
+          <p class="muted">Toutes sauf le saxophone sont des activités extrascolaires auxquelles les parents l'ont inscrit.</p>
+        </div>
+
+        <div class="callout warn-box">
+          <p><strong>Exemple de semaine typique (23-30 mai) :</strong></p>
+          <ul>
+            <li><strong>Lundi :</strong> Baseball + arbitrage de M. Tallinger</li>
+            <li><strong>Mardi :</strong> Match baseball Spencer + natation Garrett + sélection football + entraînement inter-comtés</li>
+            <li><strong>Mercredi :</strong> Natation + match baseball</li>
+            <li><strong>Jeudi :</strong> Natation + football Forest (Garrett) + match baseball Spencer + louveteaux</li>
+            <li><strong>Vendredi-Lundi :</strong> Tournoi football hors État (déplacement famille)</li>
+            <li><strong>Samedi :</strong> Match baseball Spencer (9h15) + 2 matchs football Garrett (10h15 et 15h)</li>
+          </ul>
+        </div>
+
+        <div class="callout ex">
+          <p><strong>Constat de Lareau :</strong></p>
+          <p>Les enfants des classes moyennes ont <strong>plus d'activités</strong> que les enfants des classes populaires et des familles pauvres (voir tableaux C4, C5, C6 en annexe).</p>
+          <p>Différences de genre : les garçons ont plus d'activités sportives que les filles.</p>
+        </div>
+
+        <h3>Conséquences sur le rythme familial</h3>
+
+        <div class="callout points">
+          <p><strong>Routine quotidienne stressante :</strong></p>
+          <p>Parents rentrent du travail → passent le courrier en revue → préparent pique-nique → changent de tenue → habillent les enfants → trouvent clés → sortent le chien → chargent voiture → verrouillent porte → partent.</p>
+          <p>→ Ce schéma se répète <mark>jour après jour</mark>, avec légères variations.</p>
+        </div>
+
+        <div class="callout danger">
+          <p><strong>Multiplication des problèmes organisationnels :</strong></p>
+          <ul>
+            <li><strong>Chevauchements d'événements</strong> (ex: remise diplôme neveu vs matchs football/baseball Garrett)</li>
+            <li><strong>Conflits d'horaires</strong> entre activités (entraînement vs sélection)</li>
+            <li><strong>Ajustements de dernière minute</strong> (météo, réunions travail, matchs ajoutés)</li>
+            <li>Même les <strong>sorties de Sam (4 ans)</strong> doivent être planifiées</li>
+          </ul>
+        </div>
+
+        <h3>Le calendrier : nouveau centre de la maison</h3>
+
+        <div class="callout">
+          <blockquote>
+            Au XIXe siècle, les familles se réunissaient autour de l'âtre. Aujourd'hui, <mark>le centre de la maison dans les classes moyennes est le calendrier</mark> – grand calendrier mensuel en papier blanc, accroché au mur au-dessus ou à côté du téléphone de la cuisine.
+          </blockquote>
+        </div>
+
+        <div class="callout ex">
+          <p><strong>Repérage temporel des enfants :</strong></p>
+          <ul>
+            <li>Garrett et Spencer utilisent les activités pour <strong>se repérer dans les jours de la semaine</strong></li>
+            <li>Situent les événements <strong>avant/pendant/après</strong> une activité donnée</li>
+            <li>Passent beaucoup de temps à <strong>attendre</strong> la prochaine sortie</li>
+          </ul>
+        </div>
+
+        <div class="callout warn-box">
+          <p><strong>Contraste avec classes populaires :</strong></p>
+          <p>Les parties « improvisées » de softball ou basket avec les enfants du voisinage, fréquentes chez les classes populaires, sont <strong>rares voire inexistantes</strong> dans la vie de Garrett.</p>
+        </div>
+      </section>
+
+      <!-- TRAVAIL PARENTAL -->
+      <section class="card" id="travail">
+        <div class="copybar"><button class="btn ghost" data-copy="#travail">📋 Copier</button></div>
+        <h2>Le travail de l'amour démultiplié — La charge parentale</h2>
+        
+        <div class="callout danger">
+          <p><strong>Le travail considérable des parents :</strong></p>
+          <p>Les activités des enfants occasionnent un <mark>travail considérable</mark> pour leurs parents :</p>
+          <ul>
+            <li>Remplir formulaires d'inscription</li>
+            <li>Signer chèques</li>
+            <li>Organiser covoiturage</li>
+            <li>Laver les tenues</li>
+            <li>Conduire aux activités</li>
+            <li>Préparer à boire et à manger</li>
+            <li><strong>Observer</strong> les activités (attendre que ça finisse)</li>
+          </ul>
+          <p>→ Dans la famille Tallinger, ces tâches sont <strong>multipliées par deux</strong> (selon ce que fait chacun des garçons).</p>
+        </div>
+
+        <h3>La « seconde journée de travail » (Hochschild)</h3>
+
+        <div class="callout">
+          <p><strong>Extension du concept d'Hochschild :</strong></p>
+          <p>Les enquêtes existantes documentent le « travail invisible » à la maison, mais <mark>n'examinent pas l'impact des activités des enfants</mark> sur les parents qui assurent la « seconde journée de travail ».</p>
+        </div>
+
+        <div class="callout warn-box">
+          <p><strong>Spécificité des activités organisées :</strong></p>
+          <p>Contrairement à l'heure des repas ou du coucher, les activités ont des <strong>heures de début et de fin strictes</strong>.</p>
+          <p>→ On attend des parents qu'ils déposent et récupèrent leurs enfants <strong>à l'heure</strong> (règles de sécurité).</p>
+          <p>→ Nécessité constante de respecter ces horaires → <strong>conséquences émotionnelles et physiques</strong>.</p>
+        </div>
+
+        <h3>Division genrée du travail domestique</h3>
+
+        <div class="callout ex">
+          <p><strong>M. Tallinger — un père « exceptionnellement impliqué » :</strong></p>
+          <ul>
+            <li>Joue au ballon avec les enfants</li>
+            <li>Emmène les enfants à l'école quand Louise voyage</li>
+            <li>S'occupe seul des enfants quand sa femme travaille</li>
+            <li>S'occupe de l'extérieur (pelouse, piscine, barbecue)</li>
+          </ul>
+          <p><strong>MAIS</strong> : ne considère pas que les responsabilités lui incombent <strong>à part égale</strong>.</p>
+        </div>
+
+        <div class="callout danger">
+          <p><strong>Mme Tallinger — responsable principale :</strong></p>
+          <p>Lorsque les deux parents sont présents, la plupart des tâches familiales incombent à <strong>Mme Tallinger</strong> :</p>
+          <ul>
+            <li>Préparer les repas</li>
+            <li>Habiller les enfants</li>
+            <li>Trouver et repasser les vêtements</li>
+            <li>Préparer les collations</li>
+            <li>Acheter les cadeaux (profs, Noël)</li>
+            <li>Écrire les lettres de remerciement</li>
+          </ul>
+          <p>→ Modèle genré correspondant aux <strong>attentes du personnel scolaire</strong> (on attend des mères, pas des pères, qu'elles signent les autorisations).</p>
+        </div>
+
+        <div class="callout warn-box">
+          <p><strong>Ajustement de carrière :</strong></p>
+          <p>Vers la fin de l'enquête, <strong>Mme Tallinger quitte son emploi</strong> pour un poste de cadre local à but non lucratif, avec minimum de déplacements.</p>
+          <p>→ Elle décrit cette décision comme le fait de <mark>« mettre ma carrière entre parenthèses »</mark> pour être « point d'ancrage » des enfants.</p>
+        </div>
+
+        <h3>Gestion différenciée du stress</h3>
+
+        <div class="callout">
+          <p><strong>Styles parentaux :</strong></p>
+          <ul>
+            <li><strong>M. Tallinger :</strong> arrive en trombe, sévère avec les garçons, tendu, irritable</li>
+            <li><strong>Mme Tallinger :</strong> plus détendue, calme, moins de pression visible même sous stress</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- POINT DE VUE DES ENFANTS -->
+      <section class="card" id="enfants">
+        <div class="copybar"><button class="btn ghost" data-copy="#enfants">📋 Copier</button></div>
+        <h2>Le point de vue des enfants</h2>
+        
+        <h3>Garrett : enthousiasme sélectif</h3>
+
+        <div class="callout">
+          <p><strong>Appréciation générale :</strong></p>
+          <p>Garrett apprécie ses activités, surtout le sport. Pense que sans elles, sa vie serait <strong>« ennuyeuse »</strong>.</p>
+          <p>→ Ne se plaint <strong>pas</strong> de devoir aller aux entraînements/matchs (contraste avec enfants classes populaires).</p>
+          <p>→ Visiblement <strong>déçu</strong> quand il doit manquer un match.</p>
+        </div>
+
+        <div class="callout ex">
+          <p><strong>Ce qu'il aime :</strong></p>
+          <ul>
+            <li><strong>Compétition :</strong> « défendre... et bousculer les gars »</li>
+            <li><strong>Football Forest et inter-comtés :</strong> « de plus grands terrains, de plus grands buts », bonnes équipes</li>
+            <li><strong>Événements spéciaux :</strong> très excité par tournois hors État, nouvelle tenue « SELECT »</li>
+          </ul>
+          <p><strong>Ce qui l'ennuie :</strong></p>
+          <ul>
+            <li>Football à l'école : « devient ennuyeux au bout d'un moment »</li>
+            <li>Baseball : « mon quatrième sport »</li>
+          </ul>
+        </div>
+
+        <div class="callout warn-box">
+          <p><strong>Reconnaissance de la fatigue :</strong></p>
+          <p>Jours avec 2 matchs football + 1 match baseball = « fatigants »</p>
+          <p><strong>Mais</strong> : « ce n'est pas trop. Pas pour moi. Peut-être pour mon père [parce qu']il doit m'emmener et me surveiller malgré la chaleur. »</p>
+        </div>
+
+        <div class="callout danger">
+          <p><strong>Épuisement observé :</strong></p>
+          <ul>
+            <li>Certains jours, Garrett est <strong>épuisé et de mauvaise humeur</strong></li>
+            <li>Silencieux, distant, ne répond pas aux salutations</li>
+            <li>Signes d'épuisement observés aussi chez <strong>autres enfants classes moyennes</strong> (Alexander Williams, Stacey Marshall)</li>
+            <li><strong>Contraste :</strong> PAS observé chez enfants classes populaires/pauvres (plutôt : énergie débordante)</li>
+          </ul>
+        </div>
+
+        <div class="callout">
+          <p><strong>Banalisation des événements :</strong></p>
+          <p>Le nombre d'événements majeurs semble <strong>atténuer l'importance de chacun</strong>.</p>
+          <p>Ex: Concert de printemps (saxophone en trio) suscite <strong>peu d'intérêt</strong> de Garrett.</p>
+          <p>→ Dans classes populaires, événements scolaires font l'objet de <strong>discussions abondantes et impatience</strong>.</p>
+        </div>
+
+        <h3>Spencer : tiraillements</h3>
+
+        <div class="callout warn-box">
+          <p><strong>Frustration :</strong></p>
+          <p>Spencer « se met en colère parce que nous devons toujours aller aux matchs de Garrett » (M. Tallinger).</p>
+          <p>Passe beaucoup de temps en <strong>spectateur</strong> des activités de son frère.</p>
+          <p>→ Dessin à l'école : « Regarder le football » (représente la famille regardant Garrett jouer)</p>
+        </div>
+
+        <div class="callout danger">
+          <p><strong>Anxiété de performance :</strong></p>
+          <p>Spencer moins intéressé/doué pour le sport que Garrett → <strong>inquiète ses parents</strong>.</p>
+          <p>Don : « On s'inquiète pour Spencer parce qu'il n'aime pas le sport. [...] Il s'intéresse aux sciences. Je ne pense généralement pas à ça. »</p>
+          <p>→ Spencer <strong>conscient et inquiet</strong> de cette préoccupation parentale.</p>
+        </div>
+
+        <h3>Sam : « otage » de l'emploi du temps</h3>
+
+        <div class="callout">
+          <p><strong>Situation typique :</strong></p>
+          <p>Sam rentre de garderie → goûter → remonte en voiture → se rend aux activités de Garrett → se promène, demande du goûter, joue, demande encore à manger, <strong>attend</strong> la fin.</p>
+          <p>→ 4-5 épisodes par semaine de <strong>pleurs, gémissements, plaintes</strong> (surtout quand faim/fatigue).</p>
+        </div>
+
+        <div class="callout danger">
+          <p><strong>« Effondrements » :</strong></p>
+          <p>Parfois, mécontentement atteint un niveau tel qu'il <mark>« s'effondre »</mark> :</p>
+          <ul>
+            <li>Pleurniche bruyamment</li>
+            <li>Fait ce qu'il peut pour déranger</li>
+            <li>Occasionnellement : coups de pied, cris, pleurs</li>
+          </ul>
+          <p>Ex: Concert de printemps → tient 30 min puis perd son calme.</p>
+        </div>
+      </section>
+
+      <!-- RELATIONS FRATERNELLES -->
+      <section class="card" id="fratrie">
+        <div class="copybar"><button class="btn ghost" data-copy="#fratrie">📋 Copier</button></div>
+        <h2>Compétition et conflits entre frères et sœurs</h2>
+        
+        <div class="callout danger">
+          <p><strong>Relation Garrett-Spencer : compétition intense</strong></p>
+          <p>L'infériorité relative de Spencer au niveau sportif influence sa relation avec Garrett.</p>
+        </div>
+
+        <h3>Stratégies compensatoires de Spencer</h3>
+
+        <div class="callout">
+          <p><strong>Minimiser les succès de Garrett :</strong></p>
+          <blockquote>
+            Spencer : « Garrett n'est pas vraiment bon au basket. »<br>
+            Garrett : « Ah oui ? Je suis meilleur que toi. »<br>
+            Spencer : « Ce n'est pas ce qu'il fait de mieux. »<br>
+            Garrett : « C'est pour ça que j'ai pris plein de rebonds. »
+          </blockquote>
+        </div>
+
+        <div class="callout ex">
+          <p><strong>Valoriser son avantage intellectuel :</strong></p>
+          <p>Spencer se vante périodiquement de son appartenance au <strong>programme haut potentiel</strong> (QI > 125).</p>
+          <p>→ Garrett a échoué deux fois (QI = 119) → <strong>grande détresse, beaucoup de larmes</strong>.</p>
+        </div>
+
+        <h3>Contre-attaques de Garrett</h3>
+
+        <div class="callout warn-box">
+          <p><strong>Sabotage musical :</strong></p>
+          <p>Pendant une leçon de piano, Garrett joue délibérément le morceau de Spencer pour le récital, <strong>mieux que lui</strong>, sachant que Spencer l'entend.</p>
+          <p>Professeur : « Arrête de jouer ce morceau. Ça l'ennuie de ne pas pouvoir jouer aussi vite. Tu lui voles la vedette. »</p>
+        </div>
+
+        <h3>Moments d'entraide (parfois)</h3>
+
+        <div class="callout">
+          <p><strong>Garrett peut se montrer serviable :</strong></p>
+          <p>Exemple : aide Spencer avec ses devoirs de maths, lui explique patiemment comment faire une addition avec retenue.</p>
+        </div>
+
+        <h3>Conflits violents Spencer-Sam</h3>
+
+        <div class="callout danger">
+          <p><strong>Chamailleries fréquentes et violentes :</strong></p>
+          <blockquote>
+            Spencer : « Arrête ! Arrête ! Laisse-moi tranquille ! »<br>
+            Louise : « Qu'est-ce qui se passe ici ? »<br>
+            Spencer : « Il n'arrête pas de me suivre partout ! »<br>
+            Louise (irritée) : « Je me fiche qu'il te suive. [...] Tu n'as aucune excuse pour agir comme tu le fais. »
+          </blockquote>
+          <p>→ Disputes courantes, résolues par <strong>intervention d'un tiers</strong> (parent).</p>
+        </div>
+
+        <h3>Hostilité explicite : spécificité des classes moyennes</h3>
+
+        <div class="callout warn-box">
+          <p><strong>Expression franche de la haine :</strong></p>
+          <p>Spencer demande à Sam qui il déteste le plus → Sam répond « Garrett »</p>
+          <p>Spencer dit à Sam de faire semblant de frapper la tête de Garrett avec la batte.</p>
+          <p>→ Références au fait de <strong>« détester »</strong> un membre de la famille = <mark>courantes et ne suscitent aucune réaction particulière</mark>.</p>
+        </div>
+
+        <div class="callout danger">
+          <p><strong>⚠️ Contraste majeur avec classes populaires :</strong></p>
+          <ul>
+            <li><strong>Classes moyennes :</strong> manifestations ouvertes d'hostilité, déclarations franches de haine, conflits bruyants résolus par adultes</li>
+            <li><strong>Classes populaires :</strong> agacement entre frères/sœurs mais JAMAIS déclarations de haine. Conflits moins bruyants, moins en présence d'adultes</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- L'ARGENT -->
+      <section class="card" id="argent">
+        <div class="copybar"><button class="btn ghost" data-copy="#argent">📋 Copier</button></div>
+        <h2>L'argent : toujours présent, jamais mentionné</h2>
+        
+        <h3>Coûts des activités</h3>
+
+        <div class="callout">
+          <p><strong>Dépenses importantes pour les activités de Garrett :</strong></p>
+          <table class="data">
+            <tbody>
+              <tr><td>Football</td><td>15$/mois + dépenses ponctuelles (tenues 100$)</td></tr>
+              <tr><td>Piano</td><td>23$/semaine par enfant</td></tr>
+              <tr><td>Stage tennis</td><td>50$</td></tr>
+              <tr><td>Basket hiver</td><td>30$</td></tr>
+              <tr><td>Tournois hors État</td><td>Frais de déplacement et hôtel</td></tr>
+              <tr><td>Camps d'été</td><td>Jusqu'à 200$/semaine</td></tr>
+              <tr><td><strong>TOTAL annuel (Garrett seul)</strong></td><td><mark>&gt; 4 000 $</mark></td></tr>
+            </tbody>
+          </table>
+          <p class="muted">Chiffre comparable à d'autres familles des classes moyennes.</p>
+        </div>
+
+        <h3>Silence sur les questions financières</h3>
+
+        <div class="callout danger">
+          <p><strong>Principe : l'argent n'est JAMAIS mentionné devant les enfants</strong></p>
+          <p>Les questions d'argent sont <strong>rarement évoquées</strong> dans la maison des Tallinger.</p>
+          <p>Exemples de non-mention :</p>
+          <ul>
+            <li>Formulaire photos baseball : passage de 9 à 12 cartes → <strong>pas de commentaire</strong> sur coût</li>
+            <li>Inscription équipes sportives → jamais évoqué</li>
+            <li>Sorties fast-food → pas de discussion</li>
+            <li>Rendez-vous dentiste → pas de mention</li>
+            <li>Tournois football hors État → pas évoqué</li>
+          </ul>
+        </div>
+
+        <h3>Graves difficultés financières (cachées)</h3>
+
+        <div class="callout warn-box">
+          <p><strong>Vers la fin de l'enquête :</strong></p>
+          <p>Problèmes de trésorerie dans l'entreprise → irrégularités versement salaires → retards paiement prêt maison.</p>
+          <p>Louise : « On a eu <strong>7 000$ de pénalités</strong> sur notre emprunt. Pour avoir été en retard... Et la raison pour laquelle nous sommes en retard est que notre compagnie ne peut pas nous payer. »</p>
+          <p>→ M. Tallinger en perd le sommeil.</p>
+          <p>→ <strong>RIEN n'est dit aux enfants</strong> (Mme Tallinger veut leur épargner l'anxiété qu'elle ressentait enfant).</p>
+        </div>
+
+        <h3>Transmission d'un sentiment de légitimité</h3>
+
+        <div class="callout ex">
+          <p><strong>Conséquence du silence :</strong></p>
+          <p>En ne mentionnant pas les soucis d'argent, les Tallinger et autres parents des classes moyennes transmettent un <mark>sentiment subtil de légitimité</mark> à leurs enfants.</p>
+          <p>→ Garrett et ses camarades ne se voient <strong>jamais refuser</strong> la participation à une activité en raison de son coût.</p>
+        </div>
+
+        <div class="callout danger">
+          <p><strong>⚠️ Contraste avec classes populaires/pauvres :</strong></p>
+          <p>Dans ces familles, c'est le <strong>contraire</strong> :</p>
+          <ul>
+            <li>Questions financières discutées <strong>ouvertement et presque constamment</strong></li>
+            <li>Enfants <strong>bien conscients</strong> de ce que leurs parents peuvent se permettre ou non d'acheter</li>
+          </ul>
+        </div>
+
+        <h3>Sentiment de privation relative de Garrett</h3>
+
+        <div class="callout warn-box">
+          <p><strong>Paradoxe :</strong></p>
+          <p>Malgré maison 250 000$, revenu 175 000$/an, activités coûtant 4 000$/an, Garrett est <strong>gêné par ce qu'il perçoit comme un manque de richesse</strong>.</p>
+          <p>Raison : admiration pour maisons plus grandes d'amis du football, impossibilité pour parents d'envoyer 3 enfants à l'école privée.</p>
+          <p>→ Entretien final : si pouvoir changer une chose ? <mark>« Avoir plus d'argent pour pouvoir aller dans mon ancienne école. »</mark></p>
+        </div>
+
+        <div class="callout">
+          <p><strong>Ce qui va de soi pour Garrett :</strong></p>
+          <p>Vêtements, courses, fast-food, voiture, rendez-vous médicaux, activités = <strong>droits (impossibles à remettre en question)</strong>.</p>
+          <p>Ex: dentiste offre brosse à dents gratuite → <strong>Garrett refuse</strong>.</p>
+          <p>→ Il n'imagine même pas que, pour enfants classes populaires/pauvres, ces mêmes objets/opportunités sont des <strong>privilèges (impossibles à obtenir)</strong>.</p>
+        </div>
+      </section>
+
+      <!-- COMPÉTENCES -->
+      <section class="card" id="competences">
+        <div class="copybar"><button class="btn ghost" data-copy="#competences">📋 Copier</button></div>
+        <h2>Acquérir des compétences pour la vie</h2>
+        
+        <div class="callout">
+          <p><strong>Conscience parentale :</strong></p>
+          <p>Les parents des classes moyennes sont <strong>bien conscients des avantages</strong> que ces activités procurent à leurs enfants.</p>
+        </div>
+
+        <h3>Leçons de vie selon M. Tallinger</h3>
+
+        <div class="callout points">
+          <p><strong>Le sport enseigne :</strong></p>
+          <ul>
+            <li><strong>« Quand c'est l'entraînement et quand il faut jouer pour de vrai »</strong></li>
+            <li><strong>Esprit de compétition :</strong> « Quand on est le héros, on en tire toute la satisfaction du monde ; et quand on est le bouc, on découvre vite qui sont ses vrais amis. »</li>
+            <li><strong>Maturité :</strong> « Quand les choses ne se passent pas comme tu le voudrais, tu as la capacité de te ressaisir [...] sans chercher d'excuses. »</li>
+            <li><strong>Travail en équipe :</strong> « Si notre équipe marque un but, c'est toute l'équipe qui marque le but, et si on se prend un but, c'est toute l'équipe. »</li>
+          </ul>
+        </div>
+
+        <h3>Compétences professionnelles acquises (souvent inconscientes)</h3>
+
+        <div class="callout danger">
+          <p><strong>Reproduction de situations professionnelles :</strong></p>
+          <p>Les activités organisées <mark>reproduisent sur certains aspects essentiels</mark> ce qui se passe sur le lieu de travail :</p>
+        </div>
+
+        <div class="callout ex">
+          <table class="data">
+            <thead>
+              <tr><th>Compétence acquise</th><th>Contexte d'acquisition</th><th>Application professionnelle</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Travailler avec de nouvelles personnes</strong></td><td>Nouveau groupe d'adultes pour chaque activité</td><td>Compétence de base : capacité à travailler sans difficulté avec inconnus</td></tr>
+              <tr><td><strong>Travail formel en équipe</strong></td><td>Sports collectifs, entraînements</td><td>Applicable à large éventail d'environnements (restauration rapide → projets haute technologie)</td></tr>
+              <tr><td><strong>Établir des priorités</strong></td><td>Choisir entre activités multiples</td><td>Compétence que les employeurs recherchent activement</td></tr>
+              <tr><td><strong>Performance en public</strong></td><td>Matchs devant adultes/étrangers, évaluation fondée sur performances</td><td>Habituation au regard public, évaluation par performances</td></tr>
+              <tr><td><strong>Serrer la main, regarder dans les yeux</strong></td><td>Enseignement explicite des parents</td><td>Codes professionnels de base</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout warn-box">
+          <p><strong>⚠️ Contraste avec classes populaires/pauvres :</strong></p>
+          <p>Ces enfants :</p>
+          <ul>
+            <li>Ne participent généralement <strong>PAS</strong> à des activités organisées</li>
+            <li>Adultes rencontrés hors école = <strong>membres de la famille</strong> (immédiate ou élargie)</li>
+            <li>Rencontres avec adultes dans cadre organisé = <strong>très rares</strong></li>
+            <li>N'ont <strong>jamais l'occasion de s'entraîner</strong> à ces situations professionnelles futures</li>
+          </ul>
+        </div>
+
+        <h3>Autres avantages</h3>
+
+        <div class="callout">
+          <p><strong>Horizon élargi :</strong></p>
+          <ul>
+            <li><strong>Cartes d'identité avec photo</strong> à signer (sentiment de pouvoir)</li>
+            <li><strong>Voyages</strong> (tournois hors État, hôtels, restaurants)</li>
+            <li><strong>Mobilité :</strong> chorale scolaire → Midwest, groupe artistique → Europe, camps d'été en avion</li>
+          </ul>
+          <p>→ <mark>Garrett, 10 ans, et ses camarades voyagent plus fréquemment et parcourent plus de distance</mark> que la plupart des adultes des classes populaires/pauvres.</p>
+        </div>
+
+        <h3>Renforcement par stratégies éducatives à la maison</h3>
+
+        <div class="callout ex">
+          <p><strong>Pratiques domestiques complémentaires :</strong></p>
+          <ul>
+            <li><strong>Serrer la main</strong> des hommes adultes, les regarder dans les yeux</li>
+            <li><strong>Raisonnement et argumentation</strong> comme mécanisme principal de contrôle social</li>
+            <li>Répondre aux questions par <strong>d'autres questions</strong></li>
+            <li><strong>Guider</strong> les enfants plutôt qu'être directif</li>
+            <li><strong>Lecture</strong> régulière des parents (journal, romans)</li>
+          </ul>
+          <p>→ Développement de compétences qui s'accordent avec <mark>comportements et attentes en milieux professionnel et institutionnel</mark>.</p>
+        </div>
+
+        <h3>Application des « règles du jeu » sportives au travail scolaire</h3>
+
+        <div class="callout">
+          <p><strong>Exemple :</strong></p>
+          <p>Garrett pleure parce que les devoirs sont trop difficiles.</p>
+          <p>M. Tallinger : « C'est comme un match de football. Comment tu fais, dans un match de football ? Est-ce que tu te mets à pleurer et à dire que tu ne peux pas y arriver ? Non, tu sais que ça va être difficile, alors tu redoubles d'efforts. »</p>
+          <p>→ Garrett retourne en haut et fait ses devoirs.</p>
+        </div>
+      </section>
+
+      <!-- COÛTS -->
+      <section class="card" id="couts">
+        <div class="copybar"><button class="btn ghost" data-copy="#couts">📋 Copier</button></div>
+        <h2>Avantages et coûts — Bilan de la mise en culture concertée</h2>
+        
+        <h3>Avantages pour les enfants</h3>
+
+        <div class="callout points">
+          <ul>
+            <li><strong>Compétences professionnelles :</strong> travail en équipe, gestion temps, priorités, performance publique</li>
+            <li><strong>Sentiment de légitimité :</strong> peuvent attendre services des adultes, se sentent spéciaux</li>
+            <li><strong>Compétences institutionnelles :</strong> savent naviguer dans les institutions</li>
+            <li><strong>Horizon élargi :</strong> voyages, rencontres, expériences diverses</li>
+            <li><strong>Codes professionnels :</strong> serrer la main, regarder dans les yeux, s'exprimer clairement</li>
+            <li><strong>Raisonnement et argumentation :</strong> habitués au dialogue, à la négociation</li>
+          </ul>
+        </div>
+
+        <h3>Coûts pour les enfants</h3>
+
+        <div class="callout danger">
+          <ul>
+            <li><strong>Épuisement :</strong> signes de fatigue non observés chez classes populaires</li>
+            <li><strong>Stress :</strong> obligations multiples, emplois du temps surchargés</li>
+            <li><strong>Peu de temps libre :</strong> difficulté à s'adapter au temps non structuré</li>
+            <li><strong>Relations fraternelles hostiles :</strong> compétition intense, déclarations de haine</li>
+            <li><strong>Faibles liens familiaux :</strong> peu d'interactions en face à face</li>
+            <li><strong>Famille élargie marginalisée :</strong> activités prioritaires sur famille</li>
+            <li><strong>Banalisation des événements :</strong> nombre d'événements atténue importance de chacun</li>
+          </ul>
+        </div>
+
+        <h3>Coûts pour les parents</h3>
+
+        <div class="callout warn-box">
+          <ul>
+            <li><strong>« Seconde journée de travail » alourdie :</strong> travail invisible multiplié</li>
+            <li><strong>Stress chronique :</strong> horaires à respecter, conflits à gérer</li>
+            <li><strong>Frustration :</strong> changements de dernière minute, chevauchements</li>
+            <li><strong>Division genrée renforcée :</strong> mère = responsable principale</li>
+            <li><strong>Ajustements de carrière :</strong> surtout pour les mères (« entre parenthèses »)</li>
+            <li><strong>Peu de temps familial :</strong> rarement réunis tous ensemble</li>
+          </ul>
+        </div>
+
+        <h3>Conscience limitée des parents</h3>
+
+        <div class="callout">
+          <p><strong>Les parents ne comprennent pas pleinement :</strong></p>
+          <ul>
+            <li>L'<strong>adéquation étroite</strong> entre compétences acquises (football, piano) et celles nécessaires dans postes employés/professions supérieures → <mark>passe inaperçue</mark></li>
+            <li>Les <strong>coûts</strong> (difficulté avec temps non structuré, liens fraternels faibles, domination emploi du temps enfant sur temps famille) → <strong>largement méconnus</strong></li>
+          </ul>
+        </div>
+
+        <div class="callout warn-box">
+          <p><strong>Pourquoi cette méconnaissance ?</strong></p>
+          <p>Possible que l'on comprenne mal comment l'approche des classes moyennes <mark>se conjugue avec l'idéologie dominante</mark> de notre société, ce qui rend <strong>littéralement impensable</strong> l'idée qu'une enfance de classes moyennes puisse ne pas être optimale.</p>
+        </div>
+
+        <h3>Non-reproduction de l'expérience parentale</h3>
+
+        <div class="callout ex">
+          <p><strong>Les Tallinger ne reproduisent PAS leur enfance :</strong></p>
+          <ul>
+            <li><strong>M. Tallinger :</strong> élevé seul par sa mère à partir de 4 ans, jouait dehors longtemps, jeux « improvisés » avec voisins</li>
+            <li><strong>Mme Tallinger :</strong> famille monoparentale, longues périodes temps non structuré, activités organisées seulement plus âgée</li>
+          </ul>
+          <p>→ Pourtant, ils organisent intensivement la vie de leurs enfants.</p>
+        </div>
+      </section>
+
+      <!-- VOCABULAIRE -->
+      <section class="card" id="vocabulary">
+        <div class="copybar"><button class="btn ghost" data-copy="#vocabulary">📋 Copier</button></div>
+        <h2>📖 Vocabulaire et concepts clés</h2>
+        
+        <h3>🎓 Concepts fondamentaux</h3>
+        <table class="data">
+          <tbody>
+            <tr><td><strong>Mise en culture concertée (concerted cultivation)</strong></td><td>Stratégies parentales des classes moyennes qui favorisent le développement individuel de chaque enfant via activités organisées, parfois au détriment des temps familiaux</td></tr>
+            <tr><td><strong>Accomplissement naturel (accomplishment of natural growth)</strong></td><td>Approche des classes populaires/pauvres : laisser les enfants grandir naturellement, moins d'intervention dans leur temps libre</td></tr>
+            <tr><td><strong>« Seconde journée de travail » (the second shift)</strong></td><td>Hochschild — Travail domestique et parental des femmes après leur journée de travail rémunéré</td></tr>
+            <tr><td><strong>Travail invisible</strong></td><td>Travail domestique non reconnu socialement (préparation repas, organisation, coordination emplois du temps)</td></tr>
+            <tr><td><strong>Sentiment de légitimité</strong></td><td>Se sentir en droit d'attendre certains services, se percevoir comme spécial, pouvoir négocier avec institutions</td></tr>
+            <tr><td><strong>Privation relative</strong></td><td>Se sentir défavorisé par comparaison avec un groupe de référence plus aisé (Garrett vs amis à l'école privée)</td></tr>
+          </tbody>
+        </table>
+
+        <h3>📊 Concepts liés aux activités</h3>
+        <table class="data">
+          <tbody>
+            <tr><td><strong>Activités organisées</strong></td><td>Sport, musique, scouts, etc. avec horaires fixes, encadrement adulte, évaluation de performance</td></tr>
+            <tr><td><strong>All-Star / Inter-comtés</strong></td><td>Équipes d'élite composées des meilleurs joueurs de différents clubs locaux</td></tr>
+            <tr><td><strong>Play dates</strong></td><td>Rencontres planifiées entre enfants, organisées par parents (vs jeux spontanés avec voisins)</td></tr>
+            <tr><td><strong>Play groups</strong></td><td>Groupes de jeu pour enfants d'âge préscolaire avec participation parentale</td></tr>
+            <tr><td><strong>Calendrier familial</strong></td><td>Grand calendrier mensuel mural, nouveau « centre » de la maison des classes moyennes</td></tr>
+          </tbody>
+        </table>
+
+        <h3>📊 Compétences transmises</h3>
+        <table class="data">
+          <tbody>
+            <tr><td><strong>Travail en équipe</strong></td><td>Appris via sports collectifs, applicable au monde professionnel</td></tr>
+            <tr><td><strong>Gestion des priorités</strong></td><td>Choisir entre activités multiples, compétence recherchée par employeurs</td></tr>
+            <tr><td><strong>Performance en public</strong></td><td>S'exposer au regard, être évalué, habituation au jugement</td></tr>
+            <tr><td><strong>Raisonnement et argumentation</strong></td><td>Principal mécanisme de contrôle social dans familles classes moyennes</td></tr>
+            <tr><td><strong>Navigation institutionnelle</strong></td><td>Savoir interagir avec adultes inconnus dans cadres formels</td></tr>
+          </tbody>
+        </table>
+
+        <h3>📊 Coûts observés</h3>
+        <table class="data">
+          <tbody>
+            <tr><td><strong>Épuisement</strong></td><td>Fatigue physique/émotionnelle observée chez enfants classes moyennes (pas chez classes populaires)</td></tr>
+            <tr><td><strong>« Effondrement »</strong></td><td>Sam — Pleurs, cris, coups de pieds quand patience épuisée (plusieurs fois/mois)</td></tr>
+            <tr><td><strong>Hostilité fraternelle</strong></td><td>Compétition intense, déclarations franches de haine entre frères/sœurs (spécifique classes moyennes)</td></tr>
+            <tr><td><strong>Banalisation des événements</strong></td><td>Nombre élevé d'événements atténue l'importance de chacun</td></tr>
+            <tr><td><strong>Marginalisation famille élargie</strong></td><td>Activités prioritaires sur temps avec grands-parents, cousins, oncles/tantes</td></tr>
+          </tbody>
+        </table>
+
+        <h3>👤 Auteurs et références</h3>
+        <table class="data">
+          <tbody>
+            <tr><td><strong>Annette Lareau</strong></td><td>Sociologue américaine, <em>Unequal Childhoods</em> (2003) — Observation ethnographique de 12 familles</td></tr>
+            <tr><td><strong>Arlie Hochschild</strong></td><td><em>The Second Shift</em> — Concept de « seconde journée de travail » des femmes</td></tr>
+            <tr><td><strong>Melvin Kohn</strong></td><td><em>Work and Personality</em> (1983) — Lien entre classe sociale et valeurs éducatives</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- SYNTHÈSE -->
+      <section class="card" id="synthese">
+        <div class="copybar"><button class="btn ghost" data-copy="#synthese">📋 Copier</button></div>
+        <h2>🎯 Synthèse — Points essentiels</h2>
+        
+        <div class="callout points">
+          <p><strong>La famille Tallinger — Portrait :</strong></p>
+          <ul>
+            <li>Classe moyenne aisée : <strong>175 000$/an</strong>, maison 250 000$, deux consultants diplômés Ivy League</li>
+            <li>Trois garçons : Garrett (10 ans, CM1), Spencer (7 ans, CE1), Sam (4 ans, maternelle)</li>
+            <li>Univers social <strong>homogène blanc</strong></li>
+            <li>Emplois du temps <strong>surchargés</strong> : voyages professionnels + activités multiples des enfants</li>
+          </ul>
+        </div>
+
+        <div class="callout">
+          <p><strong>Mise en culture concertée — Définition :</strong></p>
+          <p>Stratégies d'éducation favorisant le <strong>développement individuel</strong> de chaque enfant via <strong>activités organisées</strong>, parfois au détriment des temps familiaux.</p>
+          <p><strong>6 activités simultanées</strong> pour Garrett (mai) : baseball, football Forest, football inter-comtés, natation, piano, saxophone.</p>
+          <p>→ Coût annuel : <mark>&gt; 4 000$/an</mark> pour Garrett seul.</p>
+        </div>
+
+        <div class="callout ex">
+          <p><strong>Organisation quotidienne :</strong></p>
+          <ul>
+            <li>Horaires de Garrett <strong>déterminent le rythme familial</strong></li>
+            <li>Le <strong>calendrier</strong> = nouveau centre de la maison</li>
+            <li>Multiplication des problèmes : chevauchements, conflits, ajustements dernière minute</li>
+            <li>Enfants <strong>rarement tous réunis</strong> dans même pièce (sauf repas 1-2 fois/semaine)</li>
+          </ul>
+        </div>
+
+        <div class="callout warn-box">
+          <p><strong>Travail parental :</strong></p>
+          <ul>
+            <li><strong>Travail considérable :</strong> formulaires, transport, observation, préparation, lavage tenues</li>
+            <li><strong>Division genrée :</strong> M. Tallinger « exceptionnellement impliqué » MAIS Mme Tallinger = responsable principale</li>
+            <li><strong>Ajustement carrière :</strong> Mme Tallinger « met carrière entre parenthèses » pour être « point d'ancrage »</li>
+            <li><strong>Horaires stricts</strong> → conséquences émotionnelles et physiques</li>
+          </ul>
+        </div>
+
+        <div class="callout danger">
+          <p><strong>Point de vue des enfants :</strong></p>
+          <ul>
+            <li><strong>Garrett :</strong> apprécie activités, enthousiasme sélectif, parfois épuisé et de mauvaise humeur</li>
+            <li><strong>Spencer :</strong> frustré d'être spectateur, anxiété performance sportive (parents inquiets)</li>
+            <li><strong>Sam :</strong> « otage » emploi du temps, « effondrements » plusieurs fois/mois</li>
+          </ul>
+        </div>
+
+        <div class="callout">
+          <p><strong>Relations fraternelles — Spécificité classes moyennes :</strong></p>
+          <ul>
+            <li><strong>Compétition intense</strong> Garrett-Spencer (sport vs intellect, QI)</li>
+            <li><strong>Hostilité explicite :</strong> déclarations franches de haine, Spencer-Sam se chamaillent violemment</li>
+            <li>Conflits bruyants <strong>résolus par adultes</strong></li>
+            <li>⚠️ <strong>Contraste</strong> : classes populaires → PAS déclarations haine, conflits moins bruyants, moins en présence adultes</li>
+          </ul>
+        </div>
+
+        <div class="callout ex">
+          <p><strong>L'argent invisible :</strong></p>
+          <ul>
+            <li>Dépenses importantes (&gt; 4 000$/an) <strong>jamais mentionnées</strong> devant enfants</li>
+            <li>Même pendant graves difficultés financières (7 000$ pénalités) → <strong>silence total</strong></li>
+            <li>→ Transmission d'un <mark>sentiment de légitimité</mark> : activités = droits, pas privilèges</li>
+            <li>⚠️ <strong>Contraste</strong> : classes populaires/pauvres → argent discuté ouvertement et constamment</li>
+          </ul>
+        </div>
+
+        <div class="callout points">
+          <p><strong>Compétences acquises (souvent inconscientes) :</strong></p>
+          <ul>
+            <li><strong>Professionnelles :</strong> travail en équipe, gestion temps/priorités, travailler avec inconnus, performance publique</li>
+            <li><strong>Institutionnelles :</strong> naviguer dans institutions, négocier avec adultes, serrer la main, regarder dans les yeux</li>
+            <li><strong>Horizon élargi :</strong> voyages, mobilité, rencontres diverses</li>
+            <li><strong>À la maison :</strong> raisonnement/argumentation, lecture, guidage vs directivité</li>
+          </ul>
+          <p>→ Activités organisées <mark>reproduisent sur aspects essentiels</mark> ce qui se passe sur lieu de travail.</p>
+        </div>
+
+        <div class="callout danger">
+          <p><strong>Bilan avantages/coûts :</strong></p>
+                    <p><strong>AVANTAGES :</strong></p>
+          <ul>
+            <li>Compétences professionnelles précieuses</li>
+            <li>Sentiment de légitimité et confiance</li>
+            <li>Savoir naviguer dans institutions</li>
+            <li>Horizon élargi, expériences diverses</li>
+          </ul>
+          <p><strong>COÛTS :</strong></p>
+          <ul>
+            <li>Épuisement enfants + parents</li>
+            <li>Relations fraternelles hostiles</li>
+            <li>Faibles liens famille élargie</li>
+            <li>Peu temps libre / difficulté avec temps non structuré</li>
+            <li>Banalisation des événements</li>
+            <li>« Seconde journée de travail » alourdie (surtout mères)</li>
+          </ul>
+        </div>
+
+        <div class="callout warn-box">
+          <p><strong>Conscience limitée :</strong></p>
+          <ul>
+            <li>Parents <strong>ne comprennent pas pleinement</strong> l'adéquation compétences acquises/besoins professionnels futurs</li>
+            <li>Coûts (temps non structuré, liens fraternels, domination emploi du temps) <strong>largement méconnus</strong></li>
+            <li>Approche classes moyennes <strong>conjuguée avec idéologie dominante</strong> → rend impensable qu'enfance classes moyennes puisse ne pas être optimale</li>
+          </ul>
+        </div>
+
+        <div class="callout ex">
+          <p><strong>Citation finale de Lareau :</strong></p>
+          <blockquote>
+            « Il se peut que l'on comprenne mal la manière dont l'approche des classes moyennes en matière d'éducation des enfants se conjugue avec l'idéologie dominante de notre société, ce qui rend littéralement impensable l'idée qu'une enfance de classes moyennes puisse ne pas être optimale. Pourtant, [...] l'approche de l'éducation des enfants prônée par les parents des classes populaires présente de vrais avantages pour les enfants. »
+          </blockquote>
+        </div>
+
+        <div class="callout">
+          <p><strong>🎯 Message clé du chapitre :</strong></p>
+          <p>La mise en culture concertée, modèle éducatif dominant des classes moyennes américaines, transmet aux enfants des compétences précieuses pour naviguer dans les institutions et le monde professionnel, mais au prix d'un épuisement généralisé, de liens familiaux affaiblis et d'une organisation de la vie entièrement soumise aux emplois du temps des activités. Ce modèle, perçu comme allant de soi par ses acteurs, reproduit les inégalités sociales en dotant les enfants des classes moyennes d'un sentiment de légitimité et de compétences que les enfants des classes populaires n'acquièrent pas.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<script>
+(function(){
+  const $ = s => document.querySelector(s);
+  const $$ = s => Array.from(document.querySelectorAll(s));
+
+  $('#toggleTheme').addEventListener('click', () => {
+    document.body.setAttribute('data-theme', document.body.getAttribute('data-theme') === 'light' ? 'dark' : 'light');
+  });
+  $('#btnPrint').addEventListener('click', () => window.print());
+  $('#btnScrollFC').addEventListener('click', () => $('#flashcards').scrollIntoView({ behavior: 'smooth', block: 'start' }));
+
+  $$('[data-copy]').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const el = document.querySelector(btn.getAttribute('data-copy'));
+      if (!el) return;
+      try {
+        await navigator.clipboard.writeText(el.innerText.trim());
+        btn.textContent = '✅ Copié !';
+        setTimeout(() => btn.textContent = '📋 Copier', 1500);
+      } catch (e) {
+        btn.textContent = '❌ Erreur';
+        setTimeout(() => btn.textContent = '📋 Copier', 1500);
+      }
+    });
+  });
+
+  const CARDS = [
+    { q: "Qu'est-ce que la 'mise en culture concertée' (concerted cultivation) ?", a: "Stratégies d'éducation des enfants des classes moyennes qui favorisent le développement individuel de chaque enfant via activités organisées, parfois au détriment des temps familiaux et des besoins collectifs." },
+    { q: "Quelle est la scène fondatrice du chapitre sur les Tallinger ?", a: "Don Tallinger (22h, un mercredi) découvre que la soirée du lendemain est vide sur le calendrier → célèbre silencieusement, poings levés.\n→ Révèle l'emprise de la mise en culture concertée sur le temps libre des adultes." },
+    { q: "Profil socio-économique de la famille Tallinger ?", a: "• Revenu : 175 000$/an\n• Maison : 250 000$ (banlieue)\n• Parents : 40 ans, diplômés Ivy League, consultants\n• 3 fils : Garrett (10), Spencer (7), Sam (4)\n• Univers social homogène blanc" },
+    { q: "Quelles sont les 6 activités de Garrett en mai ?", a: "1) Baseball\n2) Football à Forest (club privé)\n3) Football inter-comtés (All-Star)\n4) Natation\n5) Piano\n6) Saxophone (seule activité à l'école)\n\nCoût annuel : > 4 000$" },
+    { q: "Quel est le nouveau 'centre' de la maison des classes moyennes selon Lareau ?", a: "Le CALENDRIER (grand calendrier mensuel accroché au mur près du téléphone).\n\nCitation : 'Au XIXe siècle, les familles se réunissaient autour de l'âtre. Aujourd'hui, le centre de la maison dans les classes moyennes est le calendrier.'" },
+    { q: "Quelles compétences professionnelles les enfants acquièrent-ils via les activités organisées ?", a: "• Travailler en équipe\n• Gérer priorités et itinéraires\n• Travailler avec nouvelles personnes (adultes inconnus)\n• Performance en public\n• Serrer la main, regarder dans les yeux\n• Raisonnement et argumentation\n\n→ Reproduction aspects essentiels du lieu de travail" },
+    { q: "Quels sont les principaux COÛTS de la mise en culture concertée pour les enfants ?", a: "• Épuisement (fatigue non observée chez classes populaires)\n• Relations fraternelles hostiles (compétition intense, déclarations de haine)\n• Faibles liens avec famille élargie\n• Peu de temps libre / difficulté avec temps non structuré\n• Banalisation des événements\n• Rarement réunis en famille (sauf repas 1-2 fois/semaine)" },
+    { q: "Comment se manifeste l'hostilité fraternelle chez les Tallinger ?", a: "• Garrett-Spencer : compétition sport vs intellect (QI)\n• Spencer-Sam : chamailleries violentes fréquentes\n• Déclarations FRANCHES de haine (courantes, aucune réaction)\n• Conflits bruyants résolus par adultes\n\n⚠️ CONTRASTE classes populaires : PAS déclarations haine, conflits moins bruyants" },
+    { q: "Comment l'argent est-il traité dans la famille Tallinger ?", a: "PRINCIPE : l'argent n'est JAMAIS mentionné devant les enfants.\n\nMême pendant graves difficultés (7 000$ pénalités prêt) → silence total.\n\n→ Transmission sentiment de LÉGITIMITÉ : activités = droits (impossibles à remettre en question)\n\n⚠️ Classes populaires : argent discuté ouvertement et constamment" },
+    { q: "Quel est le paradoxe du sentiment de privation relative de Garrett ?", a: "Malgré maison 250 000$, revenu 175 000$/an, activités 4 000$/an, Garrett se sent GÊNÉ par 'manque de richesse'.\n\nRaison : ne peut pas retourner à l'école privée.\n\nEntretien final : si changer une chose ? 'Avoir plus d'argent pour aller dans mon ancienne école.'" },
+    { q: "Comment se répartit le travail parental chez les Tallinger ?", a: "M. Tallinger : père 'exceptionnellement impliqué' (emmène enfants, joue au ballon, s'occupe seul d'eux)\nMAIS ne considère pas responsabilités à part égale.\n\nMme Tallinger : responsable principale (repas, vêtements, cadeaux, lettres, organisation).\n\nVers fin enquête : quitte emploi, 'met carrière entre parenthèses' pour être 'point d'ancrage'." },
+    { q: "Qu'est-ce que la 'seconde journée de travail' et comment les activités l'alourdissent-elles ?", a: "Hochschild : travail domestique/parental des femmes après travail rémunéré.\n\nActivités organisées alourdissent car :\n• Horaires stricts de début/fin\n• Formulaires, transport, observation\n• Multiplication des tâches (× nombre d'enfants)\n• Conséquences émotionnelles et physiques\n\nEnquêtes existantes n'examinaient PAS cet impact." },
+    { q: "Comment Garrett vit-il ses activités ?", a: "POSITIF :\n• Apprécie activités, surtout sport (compétition)\n• Excité événements spéciaux (tournois, tenue SELECT)\n• Sans activités = 'ennuyeux'\n• Ne se plaint pas (≠ classes populaires)\n\nNÉGATIF :\n• Parfois épuisé et de mauvaise humeur\n• Enthousiasme sélectif (concert école = peu d'intérêt)\n• Banalisation des événements" },
+    { q: "Quelle est la situation de Spencer par rapport à Garrett ?", a: "FRUSTRATION :\n• Spectateur des matchs de Garrett (en colère)\n• Dessin à l'école : 'Regarder le football'\n\nANXIÉTÉ :\n• Moins doué/intéressé par sport → inquiète parents\n• Don : 'On s'inquiète pour Spencer'\n\nCOMPENSATION :\n• Programme haut potentiel (QI > 125)\n• S'en vante (Garrett a échoué → détresse)" },
+    { q: "Quelle est la situation de Sam (4 ans) ?", a: "Sam = 'OTAGE' de l'emploi du temps de ses frères.\n\nRoutine : garderie → goûter → voiture → activités Garrett → se promène, demande goûter, attend.\n\n4-5 épisodes/semaine : pleurs, gémissements.\n\n'EFFONDREMENTS' (plusieurs fois/mois) :\n• Pleurniche bruyamment\n• Coups de pieds, cris, pleurs\n• Ex: concert de printemps → tient 30 min puis perd calme" },
+    { q: "Quelle est l'attitude des parents Tallinger face au sport ?", a: "CONVICTIONS (M. Tallinger) :\n• Sport enseigne : esprit compétition, maturité, travail en équipe\n• 'Quand tu es le héros [...] quand tu es le bouc, tu découvres tes vrais amis'\n• Rend plus fort mentalement\n• Application au scolaire : 'C'est comme un match de football. Tu redoubles d'efforts.'\n\nPRIORITÉ ABSOLUE :\n• Carte Noël : 3 garçons en tenue football\n• Activités > famille élargie" },
+    { q: "Comment les Tallinger gèrent-ils les conflits d'horaires ?", a: "FRÉQUENTS :\n• Entraînement vs sélection football\n• Remise diplôme neveu vs matchs Garrett\n• Matchs ajoutés dernière minute\n\nSOLUTIONS :\n• Ajuster horaires de travail (à contrecœur)\n• Garrett renonce à une activité\n• Priorité aux activités (ex: fête des pères → Spencer va au tournoi golf, Garrett aux matchs)\n\n→ Tensions et frustrations constantes" },
+    { q: "Quelle est la relation de la famille Tallinger avec la famille élargie ?", a: "FAIBLE INVESTISSEMENT :\n• Mère de Louise : ≥ 1 fois/semaine\n• Mère de Don : grandes fêtes seulement (vit à 1h15)\n• Cousin même âge Garrett (20 min) : vu que grandes fêtes\n\nPRIORITÉS :\n• Activités > temps avec famille\n• Ex: Garrett manque fête remise diplôme neveu pour matchs football\n\n⚠️ CONTRASTE classes populaires : liens extrêmement forts, quotidiens" },
+    { q: "Comment les enfants Tallinger se repèrent-ils dans le temps ?", a: "Utilisent les ACTIVITÉS pour se repérer :\n• Jours de la semaine\n• Événements = avant/pendant/après une activité\n• Passent beaucoup de temps à ATTENDRE la prochaine sortie\n\nConséquence :\n• Toutes activités = cadre organisé, planifié par adultes\n• Parties 'improvisées' softball/basket (fréquentes chez classes populaires) = RARES voire INEXISTANTES" },
+    { q: "Quels sont les avantages de l'horizon élargi des enfants classes moyennes ?", a: "EXPÉRIENCES :\n• Cartes d'identité avec photo à signer (sentiment pouvoir)\n• Voyages (tournois hors État, hôtels, restaurants)\n• Chorale → Midwest, groupe artistique → Europe\n• Camps d'été en avion\n\nCONSTAT LAREAU :\n'Garrett, 10 ans, et ses camarades voyagent plus fréquemment et parcourent plus de distance que la plupart des adultes des classes populaires/pauvres.'" },
+    { q: "Quelles pratiques éducatives domestiques renforcent les compétences acquises via les activités ?", a: "• Serrer la main des hommes adultes, regarder dans les yeux\n• RAISONNEMENT et ARGUMENTATION (mécanisme principal contrôle social)\n• Répondre aux questions par d'autres questions\n• GUIDER les enfants (plutôt qu'être directif)\n• Lecture régulière des parents (journal, romans)\n\n→ Compétences s'accordent avec comportements/attentes milieux professionnel et institutionnel" },
+    { q: "Pourquoi les parents comprennent-ils mal les coûts/avantages de leur approche ?", a: "MÉCONNAISSANCE :\n• Adéquation compétences acquises/besoins professionnels futurs → PASSE INAPERÇUE\n• Coûts (temps non structuré, liens fraternels, domination emploi du temps) → LARGEMENT MÉCONNUS\n\nEXPLICATION POSSIBLE :\nApproche classes moyennes se CONJUGUE avec IDÉOLOGIE DOMINANTE → rend 'littéralement IMPENSABLE' qu'enfance classes moyennes puisse ne pas être optimale." },
+    { q: "Les Tallinger reproduisent-ils leur propre enfance ?", a: "NON :\n\nM. Tallinger :\n• Élevé seul par mère (dès 4 ans)\n• Jouait dehors longtemps\n• Jeux 'improvisés' avec voisins\n\nMme Tallinger :\n• Famille monoparentale\n• Longues périodes temps non structuré\n• Activités organisées seulement plus âgée\n\n→ POURTANT organisent intensivement la vie de leurs enfants" },
+    { q: "Quelles sont les différences de genre dans les activités selon Lareau ?", a: "Constat (tableaux C5 et C6, annexe C) :\n• Garçons ont PLUS d'activités sportives que les filles\n• Enfants classes moyennes ont PLUS d'activités que enfants classes populaires/pauvres\n\nDans la famille Tallinger :\n• 3 garçons → sport = priorité absolue\n• Parents : tous deux sportifs (université, country club, golf)" },
+    { q: "Qu'est-ce qu'un 'effondrement' selon Mme Tallinger et comment se manifeste-t-il ?", a: "Terme utilisé pour SAM (4 ans) quand son mécontentement atteint niveau critique.\n\nMANIFESTATIONS :\n• Pleurniche bruyamment\n• Fait ce qu'il peut pour déranger\n• Coups de pieds, cris, pleurs\n\nFRÉQUENCE : plusieurs fois par mois\n\nCAUSE : 'otage' emploi du temps frères, attend fin activités, faim/fatigue" },
+    { q: "Comment M. Tallinger réagit-il à l'emploi du temps surchargé ?", a: "RÉACTIONS :\n• Euphorie soirée vide calendrier (célébration silencieuse)\n• Entraînement football : 'Je m'ennuyais juste. Avant j'allais à tous [...] mais il en fait tellement maintenant que j'ai arrêté'\n• 'C'est fini ? Ce serait trop beau pour être vrai'\n• Sarcasme : 'Il y a quelque chose d'arrogant dans le football [...] Et si on travaille à un poste payé à l'heure ?'\n\nSTYLE : plus tendu, irritable que Mme Tallinger" },
+    { q: "Que révèle l'exemple du short de football vert introuvable ?", a: "SCÈNE TYPIQUE :\n• Don rentre pour emmener Garrett au match\n• Garrett pas prêt, cherche lentement son short\n• Don (ton sec) : 'Garrett, on doit y aller ! Dépêche-toi ! On est en retard !'\n• Don finit par trouver le short\n\nRÉVÈLE :\n• Routine quotidienne stressante\n• Recherches dernière minute = COURANTES\n• Irritation parentale face à manque d'empressement enfant" }
+  ];
+
+  let currentIndex = 0;
+  let cardOrder = CARDS.map((_, i) => i);
+  let isFlipped = false;
+  let goodCount = 0;
+  let badCount = 0;
+
+  const flashcard = $('#flashcard');
+  const fcQuestion = $('#fcQuestion');
+  const fcAnswer = $('#fcAnswer');
+  const fcIndex = $('#fcIndex');
+  const fcTotal = $('#fcTotal');
+  const fcBar = $('#fcBar');
+  const fcGood = $('#fcGood');
+  const fcBad = $('#fcBad');
+
+  fcTotal.textContent = CARDS.length;
+
+  function updateCard() {
+    const card = CARDS[cardOrder[currentIndex]];
+    fcQuestion.textContent = card.q;
+    fcAnswer.textContent = card.a;
+    fcIndex.textContent = currentIndex + 1;
+    fcBar.style.width = ((currentIndex + 1) / CARDS.length * 100) + '%';
+    isFlipped = false;
+    flashcard.classList.remove('flipped');
+  }
+
+  function updateScore() {
+    fcGood.textContent = goodCount;
+    fcBad.textContent = badCount;
+  }
+
+  function flipCard() {
+    isFlipped = !isFlipped;
+    flashcard.classList.toggle('flipped', isFlipped);
+  }
+
+  function nextCard() {
+    currentIndex = (currentIndex + 1) % CARDS.length;
+    updateCard();
+  }
+
+  function prevCard() {
+    currentIndex = (currentIndex - 1 + CARDS.length) % CARDS.length;
+    updateCard();
+  }
+
+  function shuffleCards() {
+    for (let i = cardOrder.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [cardOrder[i], cardOrder[j]] = [cardOrder[j], cardOrder[i]];
+    }
+    currentIndex = 0;
+    updateCard();
+  }
+
+  function resetCards() {
+    cardOrder = CARDS.map((_, i) => i);
+    currentIndex = 0;
+    goodCount = 0;
+    badCount = 0;
+    updateCard();
+    updateScore();
+  }
+
+  function speakText() {
+    const text = isFlipped ? CARDS[cardOrder[currentIndex]].a : CARDS[cardOrder[currentIndex]].q;
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = 'fr-FR';
+      utterance.rate = 0.9;
+      window.speechSynthesis.speak(utterance);
+    }
+  }
+
+  function markKnew() { goodCount++; updateScore(); nextCard(); }
+  function markDidntKnow() { badCount++; updateScore(); nextCard(); }
+
+  flashcard.addEventListener('click', flipCard);
+  $('#btnFlip').addEventListener('click', flipCard);
+  $('#btnNext').addEventListener('click', nextCard);
+  $('#btnPrev').addEventListener('click', prevCard);
+  $('#btnShuffle').addEventListener('click', shuffleCards);
+  $('#btnReset').addEventListener('click', resetCards);
+  $('#btnSpeak').addEventListener('click', speakText);
+  $('#btnKnew').addEventListener('click', markKnew);
+  $('#btnDidntKnow').addEventListener('click', markDidntKnow);
+
+  document.addEventListener('keydown', (e) => {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    switch(e.code) {
+      case 'Space': e.preventDefault(); flipCard(); break;
+      case 'ArrowRight': e.preventDefault(); nextCard(); break;
+      case 'ArrowLeft': e.preventDefault(); prevCard(); break;
+      case 'KeyG': e.preventDefault(); markKnew(); break;
+      case 'KeyB': e.preventDefault(); markDidntKnow(); break;
+    }
+  });
+
+  updateCard();
+  updateScore();
+})();
+</script>
+</body>
+</html>
